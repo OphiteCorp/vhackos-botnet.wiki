@@ -1,4 +1,3 @@
-# How to launch Botnet
 ### The manual is valid from version v0.9.2
 ***
 
