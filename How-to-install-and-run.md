@@ -1,4 +1,4 @@
-### The manual is valid from version v0.9.2
+### The manual is valid from version v0.9.2+
 ***
 
 
